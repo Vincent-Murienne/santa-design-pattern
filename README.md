@@ -1,6 +1,6 @@
 # 🎅 La Fabrique du Père Noël
 
-## 📖 Description du projet
+## Description du projet
 
 **La Fabrique du Père Noël** est une application Python qui simule un
 système de gestion de commandes de cadeaux.
